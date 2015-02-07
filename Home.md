@@ -1,0 +1,2 @@
+Welcome to the Calendar-Circos wiki!
+This project is the configuration files for the circos program to allow the creation of a Calendar. The days of the month will be displayed in a radial pattern.  This will allow the addition of graphical representation of the whole year.  It eventually will display the hours of daylight and night.  The moon phases and tides.
